@@ -164,7 +164,7 @@ Each image is published with two tags: `latest` and the Git commit SHA, so every
 
 ---
 
-## Credits
+## What I did
 
 
 - Model evaluation against a baseline (accuracy, precision, recall)
