@@ -166,7 +166,6 @@ Each image is published with two tags: `latest` and the Git commit SHA, so every
 
 ## Credits
 
-Based on [Syedlukhman/MLops-diabetes-predicting-model](https://github.com/Syedlukhman/MLops-diabetes-predicting-model), rebuilt and extended with:
 
 - Model evaluation against a baseline (accuracy, precision, recall)
 - Automated API tests
